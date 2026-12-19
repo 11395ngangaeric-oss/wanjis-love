@@ -1,0 +1,289 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Wanjis - My Forever Love ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="hearts" id="hearts"></div>
+
+    <!-- WELCOME SCREEN -->
+
+    <section id="welcome" class="welcome">
+
+        <div class="welcome-content">
+
+            <div class="rose">🌹</div>
+
+            <p class="small-text">A SPECIAL PLACE MADE FOR YOU</p>
+
+            <h1>Hello, My Wanjis ❤️</h1>
+
+            <p class="welcome-message">
+                I have something special to tell you.
+                Something that comes straight from my heart.
+            </p>
+
+            <button onclick="openMyHeart()">
+                Open My Heart ❤️
+            </button>
+
+            <p class="small-text">
+                With love, always and forever.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- MAIN WEBSITE -->
+
+    <main id="mainContent" class="hidden">
+
+        <header>
+
+            <p class="small-text">
+                A LOVE STORY WRITTEN BY MY HEART
+            </p>
+
+            <h1>My Wanjis ❤️</h1>
+
+            <p>You are my today, tomorrow and forever.</p>
+
+        </header>
+
+
+        <!-- LOVE LETTER -->
+
+        <section class="love-section">
+
+            <h2>A Message From My Heart 💌</h2>
+
+            <div class="letter-box">
+
+                <h3>To My Beautiful Wanjis,</h3>
+
+                <p id="loveLetter"></p>
+
+                <p class="signature" id="signature"></p>
+
+                <button onclick="restartLetter()">
+                    Read My Letter Again ❤️
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- MUSIC SECTION -->
+
+        <section class="music-section">
+
+            <h2>Our Little Love Playlist 🎵</h2>
+
+            <p>
+                Choose the song you would love to listen to.
+                Let the music speak where words are not enough.
+            </p>
+
+            <div class="music-container">
+
+                <div class="music-card">
+
+                    <div class="music-icon">🎶</div>
+
+                    <h3>Malaika</h3>
+
+                    <p>Nyashinski</p>
+
+                    <audio id="malaika" controls preload="none">
+
+                        <source
+                            src="music/malaika.mp3"
+                            type="audio/mpeg">
+
+                        Your browser does not support audio.
+
+                    </audio>
+
+                </div>
+
+
+                <div class="music-card">
+
+                    <div class="music-icon">🎧</div>
+
+                    <h3>Rehab</h3>
+
+                    <p>Rihanna</p>
+
+                    <audio id="rehab" controls preload="none">
+
+                        <source
+                            src="music/rehab.mp3"
+                            type="audio/mpeg">
+
+                        Your browser does not support audio.
+
+                    </audio>
+
+                </div>
+
+            </div>
+
+            <p class="music-note">
+                Pick your favourite, my love. ❤️
+            </p>
+
+        </section>
+
+
+        <!-- ANNIVERSARY COUNTDOWN -->
+
+        <section class="anniversary-section">
+
+            <h2>Our Special Day ❤️</h2>
+
+            <div class="heart">❤️</div>
+
+            <h3>Every 27th of the Month</h3>
+
+            <p>Another month of loving you.</p>
+
+            <div class="countdown">
+
+                <div>
+                    <span id="days">00</span>
+                    <small>Days</small>
+                </div>
+
+                <div>
+                    <span id="hours">00</span>
+                    <small>Hours</small>
+                </div>
+
+                <div>
+                    <span id="minutes">00</span>
+                    <small>Minutes</small>
+                </div>
+
+                <div>
+                    <span id="seconds">00</span>
+                    <small>Seconds</small>
+                </div>
+
+            </div>
+
+            <h3 id="anniversaryMessage">
+                Counting down to our next beautiful day.
+            </h3>
+
+        </section>
+
+
+        <!-- REASONS I LOVE YOU -->
+
+        <section class="reasons-section">
+
+            <h2>Reasons Why I Love You ❤️</h2>
+
+            <p id="reason">
+                There are a million reasons.
+                Let me show you one.
+            </p>
+
+            <button onclick="showReason()">
+                Give Me Another Reason 💕
+            </button>
+
+        </section>
+
+
+        <!-- OUR FUTURE -->
+
+        <section class="future-section">
+
+            <h2>My Dream With You 💍</h2>
+
+            <p>
+                I don't just want beautiful moments with you.
+                I want a beautiful life with you.
+            </p>
+
+            <p>
+                I dream of a home filled with laughter,
+                happiness, peace and love.
+            </p>
+
+            <p>
+                I dream of holding your hand as we grow older
+                and watching our children grow in a home
+                where love is never in short supply.
+            </p>
+
+            <p class="gold-text">
+                I want you to be my wife and the mother
+                of our children.
+            </p>
+
+        </section>
+
+
+        <!-- FINAL SURPRISE -->
+
+        <section class="final-section">
+
+            <h2>One Last Thing, My Love ❤️</h2>
+
+            <p>
+                If I had to choose again, in every lifetime,
+                in every world, I would still choose you.
+            </p>
+
+            <button onclick="showSurprise()">
+                Open Your Surprise 💝
+            </button>
+
+            <h2 id="surpriseMessage" class="hidden">
+
+                WANJIS, I LOVE YOU. ❤️
+
+                <br>
+
+                YOU ARE MY FOREVER.
+
+            </h2>
+
+        </section>
+
+
+        <!-- FOOTER -->
+
+        <footer>
+
+            <p>Made with endless love for Wanjis ❤️</p>
+
+            <p>27th — Our Special Day</p>
+
+            <p>Forever yours. 🌹</p>
+
+        </footer>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
